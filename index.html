@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -18,17 +19,55 @@
     </header>
     <main>
         <section id="about">
-            <h2>About Me</h2>
-            <p>Hello! I'm Arya Maner, a passionate web developer with experience in creating dynamic and responsive websites. I enjoy turning ideas into reality through code.</p>
-        </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <ul>
-                <li><a href="#">Project 1</a></li>
-                <li><a href="#">Project 2</a></li>
-                <li><a href="#">Project 3</a></li>
-            </ul>
-        </section>
+    <h2>About Me</h2>
+
+    <img src="images/profile.jpg" alt="Portrait of Arya Maner">
+
+    <p>
+        Hello! I'm Arya Maner, a passionate web developer
+        interested in building responsive websites and
+        practical software solutions.
+    </p>
+</section>
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <article class="project-card">
+            <h3>NIVARA — AI Automation Workflow</h3>
+            <p>
+                Built an AI-powered elderly daily check-in workflow
+                using n8n, Gemini AI, Telegram and Google Sheets,
+                helping families stay informed about elderly users.
+            </p>
+            <a href="#" target="_blank">View Project</a>
+        </article>
+
+        <article class="project-card">
+            <h3>IntelliX — AI-Powered Coaching Institute OS</h3>
+            <p>
+                Developed responsive React interfaces for admin,
+                teacher and student roles, with dashboards,
+                role-based navigation and Supabase integration.
+            </p>
+            <a href="https://intelli-x.vercel.app" target="_blank">View Project</a>
+        </article>
+
+        <article class="project-card">
+            <h3>India Furnishing — Production Website</h3>
+            <p>
+                Built a responsive React website for a home
+                furnishing business, featuring product galleries
+                and a home-visit booking flow.
+            </p>
+            <a href="https://indiafurnishing.business" target="_blank">
+                Visit Website
+            </a>
+        </article>
+
+    </div>
+</section>
         <section id="contact">
             <h2>Contact</h2>
             <p>You can reach me at: <a href="mailto:aryamaner2329@gmail.com">aryamaner2329@gmail.com</a></p>
